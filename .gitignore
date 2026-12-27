@@ -29,10 +29,9 @@ env/
 .cache/
 
 # Runtime databases and generated data
-*.db
 *.sqlite
 *.sqlite3
-FactoryMonitoring/data/cut_log.json
+AsbestosCutting/data/*.db
 FactoryMonitoring/data/factory_preview.jpg
 
 # Uploaded and generated media

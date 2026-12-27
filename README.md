@@ -61,7 +61,9 @@ detection classes and counting accuracy may differ from the original model.
 
 ## JSON import utility
 
-Run `FactoryMonitoring\json_to_db.py` only after a `cut_log.json` has been
-created. It clears the `cutting_events` and `monitoring_summary` tables before
-importing, so back up `FactoryMonitoring\data\factory_monitoring.db` first if
-you need to preserve its current records.
+Use `FactoryMonitoring\json_to_db.py --export` to export all SQLite cutting
+events into `FactoryMonitoring\data\cut_log.json`.
+
+Use `FactoryMonitoring\json_to_db.py` to replace the SQLite cutting and summary
+tables with the current JSON snapshot. Camera URLs are stored in `.env` and are
+not included in the exported JSON or database.

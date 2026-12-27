@@ -1,0 +1,2873 @@
+{
+    "project": "Factory Machine Monitoring System",
+    "model": "segmentation.pt",
+    "video": "configured-in-.env",
+    "recording_id": "20261222_175424",
+    "processing_date": "2026-12-22T17:54:27+05:30",
+    "total_cutting_count": 318,
+    "total_cutting_events": 318,
+    "cutting_events": [
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T14:41:36+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-04T14:42:07+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-04T14:42:33+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-04T14:43:04+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T17:48:46+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-04T17:49:36+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-04T17:50:08+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-04T17:50:40+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-04T17:51:18+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-04T17:52:03+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 7,
+            "machine_id": 5,
+            "frame_number": 2444,
+            "video_time_seconds": 81.47,
+            "video_time": "00:01:21",
+            "detected_at": "2026-12-04T17:52:45+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 8,
+            "machine_id": 6,
+            "frame_number": 2889,
+            "video_time_seconds": 96.3,
+            "video_time": "00:01:36",
+            "detected_at": "2026-12-04T17:53:25+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T18:12:45+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-04T18:13:22+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-04T18:13:57+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-04T18:14:39+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-04T18:15:13+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-04T18:16:02+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 7,
+            "machine_id": 5,
+            "frame_number": 2444,
+            "video_time_seconds": 81.47,
+            "video_time": "00:01:21",
+            "detected_at": "2026-12-04T18:16:34+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 8,
+            "machine_id": 6,
+            "frame_number": 2889,
+            "video_time_seconds": 96.3,
+            "video_time": "00:01:36",
+            "detected_at": "2026-12-04T18:17:14+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 21,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T18:39:07+05:30",
+            "recording_id": null
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T18:50:04.587006+05:30",
+            "recording_id": "20261204_184926"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-04T18:50:41.249516+05:30",
+            "recording_id": "20261204_184926"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T18:55:50.066583+05:30",
+            "recording_id": "20261204_185520"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-04T18:57:49.350516+05:30",
+            "recording_id": "20261204_185719"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-04T18:58:26.008232+05:30",
+            "recording_id": "20261204_185719"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-04T18:58:58.756027+05:30",
+            "recording_id": "20261204_185719"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-04T18:59:28.416695+05:30",
+            "recording_id": "20261204_185719"
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-04T18:59:58.417771+05:30",
+            "recording_id": "20261204_185719"
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-04T19:00:47.651834+05:30",
+            "recording_id": "20261204_185719"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T12:05:45.209106+05:30",
+            "recording_id": "20261207_120500"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T12:06:23.743152+05:30",
+            "recording_id": "20261207_120500"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T12:07:03.149835+05:30",
+            "recording_id": "20261207_120500"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T12:13:24.861658+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T12:14:05.727130+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T12:14:42.955789+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-07T12:15:19.657247+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-07T12:15:53.715213+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-07T12:16:42.216525+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 7,
+            "machine_id": 5,
+            "frame_number": 2444,
+            "video_time_seconds": 81.47,
+            "video_time": "00:01:21",
+            "detected_at": "2026-12-07T12:17:22.749522+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 8,
+            "machine_id": 6,
+            "frame_number": 2889,
+            "video_time_seconds": 96.3,
+            "video_time": "00:01:36",
+            "detected_at": "2026-12-07T12:18:09.586419+05:30",
+            "recording_id": "20261207_121245"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T12:56:00.062182+05:30",
+            "recording_id": "20261207_125504"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T13:17:11.522426+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T13:18:11.990544+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T13:19:02.423078+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-07T13:19:53.425486+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-07T13:20:48.006962+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-07T13:21:52.920798+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 7,
+            "machine_id": 5,
+            "frame_number": 2444,
+            "video_time_seconds": 81.47,
+            "video_time": "00:01:21",
+            "detected_at": "2026-12-07T13:22:47.798087+05:30",
+            "recording_id": "20261207_131611"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 122,
+            "video_time_seconds": 4.88,
+            "video_time": "00:00:04",
+            "detected_at": "2026-12-07T13:55:25.001476+05:30",
+            "recording_id": "20261207_135453"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 479,
+            "video_time_seconds": 19.16,
+            "video_time": "00:00:19",
+            "detected_at": "2026-12-07T13:56:20.609798+05:30",
+            "recording_id": "20261207_135453"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 1,
+            "frame_number": 846,
+            "video_time_seconds": 33.84,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T13:57:22.116341+05:30",
+            "recording_id": "20261207_135453"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 1,
+            "frame_number": 981,
+            "video_time_seconds": 39.24,
+            "video_time": "00:00:39",
+            "detected_at": "2026-12-07T13:57:45.753148+05:30",
+            "recording_id": "20261207_135453"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 45,
+            "video_time_seconds": 1.8,
+            "video_time": "00:00:01",
+            "detected_at": "2026-12-07T16:06:43.382801+05:30",
+            "recording_id": "20261207_160632"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 353,
+            "video_time_seconds": 14.12,
+            "video_time": "00:00:14",
+            "detected_at": "2026-12-07T16:13:31.131720+05:30",
+            "recording_id": "20261207_161236"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 285,
+            "video_time_seconds": 11.4,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T16:23:14.538940+05:30",
+            "recording_id": "20261207_162242"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 129,
+            "video_time_seconds": 5.16,
+            "video_time": "00:00:05",
+            "detected_at": "2026-12-07T17:12:32.855248+05:30",
+            "recording_id": "20261207_171207"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T18:47:04.238972+05:30",
+            "recording_id": "20261207_184623"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T18:47:41.165247+05:30",
+            "recording_id": "20261207_184623"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T18:54:36.286158+05:30",
+            "recording_id": "20261207_185348"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T18:55:23.065019+05:30",
+            "recording_id": "20261207_185348"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T18:56:01.235466+05:30",
+            "recording_id": "20261207_185348"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T18:57:06.128073+05:30",
+            "recording_id": "20261207_185621"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T18:57:42.644085+05:30",
+            "recording_id": "20261207_185621"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T18:58:13.036784+05:30",
+            "recording_id": "20261207_185621"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-07T18:58:47.001878+05:30",
+            "recording_id": "20261207_185621"
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-07T18:59:28.535488+05:30",
+            "recording_id": "20261207_185621"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T19:01:21.932904+05:30",
+            "recording_id": "20261207_190040"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T19:02:02.472681+05:30",
+            "recording_id": "20261207_190040"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T19:03:43.878852+05:30",
+            "recording_id": "20261207_190306"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T19:04:24.536969+05:30",
+            "recording_id": "20261207_190306"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-07T19:05:00.600249+05:30",
+            "recording_id": "20261207_190306"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-07T19:05:41.258623+05:30",
+            "recording_id": "20261207_190306"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T19:07:25.682208+05:30",
+            "recording_id": "20261207_190643"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-07T19:08:05.602247+05:30",
+            "recording_id": "20261207_190643"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-07T19:09:13.235658+05:30",
+            "recording_id": "20261207_190837"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T11:28:48.337828+05:30",
+            "recording_id": "20261208_112509"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T11:31:08.414071+05:30",
+            "recording_id": "20261208_112509"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T11:34:27.647492+05:30",
+            "recording_id": "20261208_113319"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T11:35:28.772720+05:30",
+            "recording_id": "20261208_113319"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T11:37:52.039082+05:30",
+            "recording_id": "20261208_113627"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T11:39:26.135549+05:30",
+            "recording_id": "20261208_113627"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T11:43:33.363964+05:30",
+            "recording_id": "20261208_114212"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T11:44:43.822522+05:30",
+            "recording_id": "20261208_114212"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T11:46:49.637491+05:30",
+            "recording_id": "20261208_114526"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T11:48:06.839832+05:30",
+            "recording_id": "20261208_114526"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T12:01:12.950482+05:30",
+            "recording_id": "20261208_115958"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T12:02:30.372075+05:30",
+            "recording_id": "20261208_115958"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T12:05:24.391750+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 334,
+            "video_time_seconds": 11.13,
+            "video_time": "00:00:11",
+            "detected_at": "2026-12-08T12:07:04.199975+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T12:07:06.848435+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-08T12:08:25.300217+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 684,
+            "video_time_seconds": 22.8,
+            "video_time": "00:00:22",
+            "detected_at": "2026-12-08T12:08:33.209708+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 3,
+            "machine_id": 4,
+            "frame_number": 1013,
+            "video_time_seconds": 33.77,
+            "video_time": "00:00:33",
+            "detected_at": "2026-12-08T12:09:53.537799+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-08T12:09:54.457455+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 4,
+            "machine_id": 5,
+            "frame_number": 1353,
+            "video_time_seconds": 45.1,
+            "video_time": "00:00:45",
+            "detected_at": "2026-12-08T12:11:16.583126+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-08T12:11:39.585452+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 5,
+            "machine_id": 5,
+            "frame_number": 1683,
+            "video_time_seconds": 56.1,
+            "video_time": "00:00:56",
+            "detected_at": "2026-12-08T12:12:39.187850+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-08T12:13:25.800829+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 6,
+            "machine_id": 5,
+            "frame_number": 2103,
+            "video_time_seconds": 70.1,
+            "video_time": "00:01:10",
+            "detected_at": "2026-12-08T12:14:35.154108+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 7,
+            "machine_id": 5,
+            "frame_number": 2444,
+            "video_time_seconds": 81.47,
+            "video_time": "00:01:21",
+            "detected_at": "2026-12-08T12:15:05.646314+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 7,
+            "machine_id": 5,
+            "frame_number": 2444,
+            "video_time_seconds": 81.47,
+            "video_time": "00:01:21",
+            "detected_at": "2026-12-08T12:16:00.513200+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 8,
+            "machine_id": 6,
+            "frame_number": 2889,
+            "video_time_seconds": 96.3,
+            "video_time": "00:01:36",
+            "detected_at": "2026-12-08T12:16:26.132240+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 8,
+            "machine_id": 6,
+            "frame_number": 2889,
+            "video_time_seconds": 96.3,
+            "video_time": "00:01:36",
+            "detected_at": "2026-12-08T12:16:58.096969+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 9,
+            "machine_id": 6,
+            "frame_number": 3270,
+            "video_time_seconds": 109.0,
+            "video_time": "00:01:49",
+            "detected_at": "2026-12-08T12:17:28.616565+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 9,
+            "machine_id": 6,
+            "frame_number": 3270,
+            "video_time_seconds": 109.0,
+            "video_time": "00:01:49",
+            "detected_at": "2026-12-08T12:17:50.796239+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 10,
+            "machine_id": 6,
+            "frame_number": 3593,
+            "video_time_seconds": 119.77,
+            "video_time": "00:01:59",
+            "detected_at": "2026-12-08T12:18:13.115372+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 10,
+            "machine_id": 6,
+            "frame_number": 3593,
+            "video_time_seconds": 119.77,
+            "video_time": "00:01:59",
+            "detected_at": "2026-12-08T12:18:35.194925+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 11,
+            "machine_id": 9,
+            "frame_number": 3922,
+            "video_time_seconds": 130.73,
+            "video_time": "00:02:10",
+            "detected_at": "2026-12-08T12:18:57.497257+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 11,
+            "machine_id": 9,
+            "frame_number": 3922,
+            "video_time_seconds": 130.73,
+            "video_time": "00:02:10",
+            "detected_at": "2026-12-08T12:19:22.951169+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 12,
+            "machine_id": 10,
+            "frame_number": 4262,
+            "video_time_seconds": 142.07,
+            "video_time": "00:02:22",
+            "detected_at": "2026-12-08T12:19:56.924054+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 12,
+            "machine_id": 10,
+            "frame_number": 4262,
+            "video_time_seconds": 142.07,
+            "video_time": "00:02:22",
+            "detected_at": "2026-12-08T12:20:23.014617+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 13,
+            "machine_id": 10,
+            "frame_number": 4592,
+            "video_time_seconds": 153.07,
+            "video_time": "00:02:33",
+            "detected_at": "2026-12-08T12:20:47.182763+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 13,
+            "machine_id": 10,
+            "frame_number": 4592,
+            "video_time_seconds": 153.07,
+            "video_time": "00:02:33",
+            "detected_at": "2026-12-08T12:21:09.157972+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 14,
+            "machine_id": 10,
+            "frame_number": 5012,
+            "video_time_seconds": 167.07,
+            "video_time": "00:02:47",
+            "detected_at": "2026-12-08T12:21:46.022341+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 14,
+            "machine_id": 10,
+            "frame_number": 5012,
+            "video_time_seconds": 167.07,
+            "video_time": "00:02:47",
+            "detected_at": "2026-12-08T12:22:07.744184+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 15,
+            "machine_id": 10,
+            "frame_number": 5353,
+            "video_time_seconds": 178.43,
+            "video_time": "00:02:58",
+            "detected_at": "2026-12-08T12:22:37.624936+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 15,
+            "machine_id": 10,
+            "frame_number": 5353,
+            "video_time_seconds": 178.43,
+            "video_time": "00:02:58",
+            "detected_at": "2026-12-08T12:23:01.251497+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 16,
+            "machine_id": 11,
+            "frame_number": 5798,
+            "video_time_seconds": 193.27,
+            "video_time": "00:03:13",
+            "detected_at": "2026-12-08T12:23:40.808384+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 16,
+            "machine_id": 11,
+            "frame_number": 5798,
+            "video_time_seconds": 193.27,
+            "video_time": "00:03:13",
+            "detected_at": "2026-12-08T12:24:07.304463+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 17,
+            "machine_id": 11,
+            "frame_number": 6179,
+            "video_time_seconds": 205.97,
+            "video_time": "00:03:25",
+            "detected_at": "2026-12-08T12:24:44.510169+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 17,
+            "machine_id": 11,
+            "frame_number": 6179,
+            "video_time_seconds": 205.97,
+            "video_time": "00:03:25",
+            "detected_at": "2026-12-08T12:25:06.923245+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 18,
+            "machine_id": 11,
+            "frame_number": 6502,
+            "video_time_seconds": 216.73,
+            "video_time": "00:03:36",
+            "detected_at": "2026-12-08T12:25:36.243585+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 18,
+            "machine_id": 11,
+            "frame_number": 6502,
+            "video_time_seconds": 216.73,
+            "video_time": "00:03:36",
+            "detected_at": "2026-12-08T12:26:00.563184+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 19,
+            "machine_id": 14,
+            "frame_number": 6831,
+            "video_time_seconds": 227.7,
+            "video_time": "00:03:47",
+            "detected_at": "2026-12-08T12:26:25.629544+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 19,
+            "machine_id": 14,
+            "frame_number": 6831,
+            "video_time_seconds": 227.7,
+            "video_time": "00:03:47",
+            "detected_at": "2026-12-08T12:26:48.984725+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 20,
+            "machine_id": 15,
+            "frame_number": 7171,
+            "video_time_seconds": 239.03,
+            "video_time": "00:03:59",
+            "detected_at": "2026-12-08T12:27:14.714782+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 20,
+            "machine_id": 15,
+            "frame_number": 7171,
+            "video_time_seconds": 239.03,
+            "video_time": "00:03:59",
+            "detected_at": "2026-12-08T12:27:36.397704+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 21,
+            "machine_id": 15,
+            "frame_number": 7501,
+            "video_time_seconds": 250.03,
+            "video_time": "00:04:10",
+            "detected_at": "2026-12-08T12:28:01.943921+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 21,
+            "machine_id": 15,
+            "frame_number": 7501,
+            "video_time_seconds": 250.03,
+            "video_time": "00:04:10",
+            "detected_at": "2026-12-08T12:28:23.357591+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 22,
+            "machine_id": 15,
+            "frame_number": 7921,
+            "video_time_seconds": 264.03,
+            "video_time": "00:04:24",
+            "detected_at": "2026-12-08T12:29:07.337202+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 22,
+            "machine_id": 15,
+            "frame_number": 7921,
+            "video_time_seconds": 264.03,
+            "video_time": "00:04:24",
+            "detected_at": "2026-12-08T12:29:23.967085+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 23,
+            "machine_id": 15,
+            "frame_number": 8262,
+            "video_time_seconds": 275.4,
+            "video_time": "00:04:35",
+            "detected_at": "2026-12-08T12:29:55.848654+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 23,
+            "machine_id": 15,
+            "frame_number": 8262,
+            "video_time_seconds": 275.4,
+            "video_time": "00:04:35",
+            "detected_at": "2026-12-08T12:30:12.026104+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 24,
+            "machine_id": 16,
+            "frame_number": 8707,
+            "video_time_seconds": 290.23,
+            "video_time": "00:04:50",
+            "detected_at": "2026-12-08T12:30:55.706001+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 24,
+            "machine_id": 16,
+            "frame_number": 8707,
+            "video_time_seconds": 290.23,
+            "video_time": "00:04:50",
+            "detected_at": "2026-12-08T12:31:11.619553+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 25,
+            "machine_id": 16,
+            "frame_number": 9088,
+            "video_time_seconds": 302.93,
+            "video_time": "00:05:02",
+            "detected_at": "2026-12-08T12:31:52.719884+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 25,
+            "machine_id": 16,
+            "frame_number": 9088,
+            "video_time_seconds": 302.93,
+            "video_time": "00:05:02",
+            "detected_at": "2026-12-08T12:32:07.381529+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 26,
+            "machine_id": 16,
+            "frame_number": 9411,
+            "video_time_seconds": 313.7,
+            "video_time": "00:05:13",
+            "detected_at": "2026-12-08T12:32:37.922981+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 26,
+            "machine_id": 16,
+            "frame_number": 9411,
+            "video_time_seconds": 313.7,
+            "video_time": "00:05:13",
+            "detected_at": "2026-12-08T12:32:52.593918+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 27,
+            "machine_id": 19,
+            "frame_number": 9740,
+            "video_time_seconds": 324.67,
+            "video_time": "00:05:24",
+            "detected_at": "2026-12-08T12:33:21.926721+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 27,
+            "machine_id": 19,
+            "frame_number": 9740,
+            "video_time_seconds": 324.67,
+            "video_time": "00:05:24",
+            "detected_at": "2026-12-08T12:33:36.722378+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 28,
+            "machine_id": 20,
+            "frame_number": 10080,
+            "video_time_seconds": 336.0,
+            "video_time": "00:05:36",
+            "detected_at": "2026-12-08T12:34:08.621494+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 28,
+            "machine_id": 20,
+            "frame_number": 10080,
+            "video_time_seconds": 336.0,
+            "video_time": "00:05:36",
+            "detected_at": "2026-12-08T12:34:22.249370+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 29,
+            "machine_id": 20,
+            "frame_number": 10410,
+            "video_time_seconds": 347.0,
+            "video_time": "00:05:47",
+            "detected_at": "2026-12-08T12:34:55.454069+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 29,
+            "machine_id": 20,
+            "frame_number": 10410,
+            "video_time_seconds": 347.0,
+            "video_time": "00:05:47",
+            "detected_at": "2026-12-08T12:35:09.071686+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 30,
+            "machine_id": 20,
+            "frame_number": 10830,
+            "video_time_seconds": 361.0,
+            "video_time": "00:06:01",
+            "detected_at": "2026-12-08T12:36:02.429382+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 30,
+            "machine_id": 20,
+            "frame_number": 10830,
+            "video_time_seconds": 361.0,
+            "video_time": "00:06:01",
+            "detected_at": "2026-12-08T12:36:11.663500+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 31,
+            "machine_id": 20,
+            "frame_number": 11171,
+            "video_time_seconds": 372.37,
+            "video_time": "00:06:12",
+            "detected_at": "2026-12-08T12:36:50.446711+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 31,
+            "machine_id": 20,
+            "frame_number": 11171,
+            "video_time_seconds": 372.37,
+            "video_time": "00:06:12",
+            "detected_at": "2026-12-08T12:37:00.492990+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 32,
+            "machine_id": 21,
+            "frame_number": 11616,
+            "video_time_seconds": 387.2,
+            "video_time": "00:06:27",
+            "detected_at": "2026-12-08T12:37:52.551102+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 32,
+            "machine_id": 21,
+            "frame_number": 11616,
+            "video_time_seconds": 387.2,
+            "video_time": "00:06:27",
+            "detected_at": "2026-12-08T12:38:02.514889+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 33,
+            "machine_id": 21,
+            "frame_number": 11997,
+            "video_time_seconds": 399.9,
+            "video_time": "00:06:39",
+            "detected_at": "2026-12-08T12:38:49.221803+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 33,
+            "machine_id": 21,
+            "frame_number": 11997,
+            "video_time_seconds": 399.9,
+            "video_time": "00:06:39",
+            "detected_at": "2026-12-08T12:38:58.365524+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 34,
+            "machine_id": 21,
+            "frame_number": 12320,
+            "video_time_seconds": 410.67,
+            "video_time": "00:06:50",
+            "detected_at": "2026-12-08T12:39:37.830992+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 34,
+            "machine_id": 21,
+            "frame_number": 12320,
+            "video_time_seconds": 410.67,
+            "video_time": "00:06:50",
+            "detected_at": "2026-12-08T12:39:48.265594+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 35,
+            "machine_id": 24,
+            "frame_number": 12649,
+            "video_time_seconds": 421.63,
+            "video_time": "00:07:01",
+            "detected_at": "2026-12-08T12:40:22.337269+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 35,
+            "machine_id": 24,
+            "frame_number": 12649,
+            "video_time_seconds": 421.63,
+            "video_time": "00:07:01",
+            "detected_at": "2026-12-08T12:40:32.430525+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 36,
+            "machine_id": 25,
+            "frame_number": 12989,
+            "video_time_seconds": 432.97,
+            "video_time": "00:07:12",
+            "detected_at": "2026-12-08T12:41:08.002627+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 36,
+            "machine_id": 25,
+            "frame_number": 12989,
+            "video_time_seconds": 432.97,
+            "video_time": "00:07:12",
+            "detected_at": "2026-12-08T12:41:18.408671+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 37,
+            "machine_id": 25,
+            "frame_number": 13319,
+            "video_time_seconds": 443.97,
+            "video_time": "00:07:23",
+            "detected_at": "2026-12-08T12:41:53.790338+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 37,
+            "machine_id": 25,
+            "frame_number": 13319,
+            "video_time_seconds": 443.97,
+            "video_time": "00:07:23",
+            "detected_at": "2026-12-08T12:42:03.973344+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 38,
+            "machine_id": 25,
+            "frame_number": 13739,
+            "video_time_seconds": 457.97,
+            "video_time": "00:07:37",
+            "detected_at": "2026-12-08T12:42:52.353554+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 38,
+            "machine_id": 25,
+            "frame_number": 13739,
+            "video_time_seconds": 457.97,
+            "video_time": "00:07:37",
+            "detected_at": "2026-12-08T12:43:02.842237+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 39,
+            "machine_id": 25,
+            "frame_number": 14080,
+            "video_time_seconds": 469.33,
+            "video_time": "00:07:49",
+            "detected_at": "2026-12-08T12:43:39.968950+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 39,
+            "machine_id": 25,
+            "frame_number": 14080,
+            "video_time_seconds": 469.33,
+            "video_time": "00:07:49",
+            "detected_at": "2026-12-08T12:43:50.584798+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 40,
+            "machine_id": 26,
+            "frame_number": 14525,
+            "video_time_seconds": 484.17,
+            "video_time": "00:08:04",
+            "detected_at": "2026-12-08T12:44:39.773730+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 40,
+            "machine_id": 26,
+            "frame_number": 14525,
+            "video_time_seconds": 484.17,
+            "video_time": "00:08:04",
+            "detected_at": "2026-12-08T12:44:49.538157+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 41,
+            "machine_id": 26,
+            "frame_number": 14906,
+            "video_time_seconds": 496.87,
+            "video_time": "00:08:16",
+            "detected_at": "2026-12-08T12:45:40.157973+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 41,
+            "machine_id": 26,
+            "frame_number": 14906,
+            "video_time_seconds": 496.87,
+            "video_time": "00:08:16",
+            "detected_at": "2026-12-08T12:45:53.411713+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 42,
+            "machine_id": 26,
+            "frame_number": 15229,
+            "video_time_seconds": 507.63,
+            "video_time": "00:08:27",
+            "detected_at": "2026-12-08T12:46:31.286311+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 42,
+            "machine_id": 26,
+            "frame_number": 15229,
+            "video_time_seconds": 507.63,
+            "video_time": "00:08:27",
+            "detected_at": "2026-12-08T12:46:41.658817+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 43,
+            "machine_id": 29,
+            "frame_number": 15558,
+            "video_time_seconds": 518.6,
+            "video_time": "00:08:38",
+            "detected_at": "2026-12-08T12:47:17.912594+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 43,
+            "machine_id": 29,
+            "frame_number": 15558,
+            "video_time_seconds": 518.6,
+            "video_time": "00:08:38",
+            "detected_at": "2026-12-08T12:47:28.265386+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 44,
+            "machine_id": 30,
+            "frame_number": 15898,
+            "video_time_seconds": 529.93,
+            "video_time": "00:08:49",
+            "detected_at": "2026-12-08T12:48:04.787574+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 44,
+            "machine_id": 30,
+            "frame_number": 15898,
+            "video_time_seconds": 529.93,
+            "video_time": "00:08:49",
+            "detected_at": "2026-12-08T12:48:14.718680+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 45,
+            "machine_id": 30,
+            "frame_number": 16228,
+            "video_time_seconds": 540.93,
+            "video_time": "00:09:00",
+            "detected_at": "2026-12-08T12:48:51.774454+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 45,
+            "machine_id": 30,
+            "frame_number": 16228,
+            "video_time_seconds": 540.93,
+            "video_time": "00:09:00",
+            "detected_at": "2026-12-08T12:49:02.121358+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 46,
+            "machine_id": 30,
+            "frame_number": 16648,
+            "video_time_seconds": 554.93,
+            "video_time": "00:09:14",
+            "detected_at": "2026-12-08T12:49:51.262530+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 46,
+            "machine_id": 30,
+            "frame_number": 16648,
+            "video_time_seconds": 554.93,
+            "video_time": "00:09:14",
+            "detected_at": "2026-12-08T12:50:01.957357+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 47,
+            "machine_id": 30,
+            "frame_number": 16989,
+            "video_time_seconds": 566.3,
+            "video_time": "00:09:26",
+            "detected_at": "2026-12-08T12:50:39.908958+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 47,
+            "machine_id": 30,
+            "frame_number": 16989,
+            "video_time_seconds": 566.3,
+            "video_time": "00:09:26",
+            "detected_at": "2026-12-08T12:50:49.714192+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 48,
+            "machine_id": 31,
+            "frame_number": 17434,
+            "video_time_seconds": 581.13,
+            "video_time": "00:09:41",
+            "detected_at": "2026-12-08T12:51:39.456756+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 48,
+            "machine_id": 31,
+            "frame_number": 17434,
+            "video_time_seconds": 581.13,
+            "video_time": "00:09:41",
+            "detected_at": "2026-12-08T12:51:49.833147+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 49,
+            "machine_id": 31,
+            "frame_number": 17815,
+            "video_time_seconds": 593.83,
+            "video_time": "00:09:53",
+            "detected_at": "2026-12-08T12:52:34.808381+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 49,
+            "machine_id": 31,
+            "frame_number": 17815,
+            "video_time_seconds": 593.83,
+            "video_time": "00:09:53",
+            "detected_at": "2026-12-08T12:52:45.739950+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 50,
+            "machine_id": 31,
+            "frame_number": 18138,
+            "video_time_seconds": 604.6,
+            "video_time": "00:10:04",
+            "detected_at": "2026-12-08T12:53:30.668442+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 50,
+            "machine_id": 31,
+            "frame_number": 18138,
+            "video_time_seconds": 604.6,
+            "video_time": "00:10:04",
+            "detected_at": "2026-12-08T12:53:41.702489+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 51,
+            "machine_id": 34,
+            "frame_number": 18467,
+            "video_time_seconds": 615.57,
+            "video_time": "00:10:15",
+            "detected_at": "2026-12-08T12:54:30.630395+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 51,
+            "machine_id": 34,
+            "frame_number": 18467,
+            "video_time_seconds": 615.57,
+            "video_time": "00:10:15",
+            "detected_at": "2026-12-08T12:54:42.997581+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 52,
+            "machine_id": 35,
+            "frame_number": 18807,
+            "video_time_seconds": 626.9,
+            "video_time": "00:10:26",
+            "detected_at": "2026-12-08T12:55:18.774804+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 52,
+            "machine_id": 35,
+            "frame_number": 18807,
+            "video_time_seconds": 626.9,
+            "video_time": "00:10:26",
+            "detected_at": "2026-12-08T12:55:29.226468+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 53,
+            "machine_id": 35,
+            "frame_number": 19137,
+            "video_time_seconds": 637.9,
+            "video_time": "00:10:37",
+            "detected_at": "2026-12-08T12:56:05.647343+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 53,
+            "machine_id": 35,
+            "frame_number": 19137,
+            "video_time_seconds": 637.9,
+            "video_time": "00:10:37",
+            "detected_at": "2026-12-08T12:56:15.721909+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 54,
+            "machine_id": 35,
+            "frame_number": 19557,
+            "video_time_seconds": 651.9,
+            "video_time": "00:10:51",
+            "detected_at": "2026-12-08T12:57:09.243103+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 54,
+            "machine_id": 35,
+            "frame_number": 19557,
+            "video_time_seconds": 651.9,
+            "video_time": "00:10:51",
+            "detected_at": "2026-12-08T12:57:19.593343+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 55,
+            "machine_id": 35,
+            "frame_number": 19898,
+            "video_time_seconds": 663.27,
+            "video_time": "00:11:03",
+            "detected_at": "2026-12-08T12:58:07.063309+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 55,
+            "machine_id": 35,
+            "frame_number": 19898,
+            "video_time_seconds": 663.27,
+            "video_time": "00:11:03",
+            "detected_at": "2026-12-08T12:58:16.953062+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 56,
+            "machine_id": 36,
+            "frame_number": 20343,
+            "video_time_seconds": 678.1,
+            "video_time": "00:11:18",
+            "detected_at": "2026-12-08T12:59:14.203636+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 56,
+            "machine_id": 36,
+            "frame_number": 20343,
+            "video_time_seconds": 678.1,
+            "video_time": "00:11:18",
+            "detected_at": "2026-12-08T12:59:25.416097+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 57,
+            "machine_id": 36,
+            "frame_number": 20724,
+            "video_time_seconds": 690.8,
+            "video_time": "00:11:30",
+            "detected_at": "2026-12-08T13:00:19.263219+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 57,
+            "machine_id": 36,
+            "frame_number": 20724,
+            "video_time_seconds": 690.8,
+            "video_time": "00:11:30",
+            "detected_at": "2026-12-08T13:00:27.236986+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 58,
+            "machine_id": 36,
+            "frame_number": 21047,
+            "video_time_seconds": 701.57,
+            "video_time": "00:11:41",
+            "detected_at": "2026-12-08T13:01:06.099639+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 58,
+            "machine_id": 36,
+            "frame_number": 21047,
+            "video_time_seconds": 701.57,
+            "video_time": "00:11:41",
+            "detected_at": "2026-12-08T13:01:13.990907+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 59,
+            "machine_id": 39,
+            "frame_number": 21376,
+            "video_time_seconds": 712.53,
+            "video_time": "00:11:52",
+            "detected_at": "2026-12-08T13:01:51.952305+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 59,
+            "machine_id": 39,
+            "frame_number": 21376,
+            "video_time_seconds": 712.53,
+            "video_time": "00:11:52",
+            "detected_at": "2026-12-08T13:01:59.306364+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 60,
+            "machine_id": 40,
+            "frame_number": 21716,
+            "video_time_seconds": 723.87,
+            "video_time": "00:12:03",
+            "detected_at": "2026-12-08T13:02:39.500395+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 60,
+            "machine_id": 40,
+            "frame_number": 21716,
+            "video_time_seconds": 723.87,
+            "video_time": "00:12:03",
+            "detected_at": "2026-12-08T13:02:46.213128+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 61,
+            "machine_id": 40,
+            "frame_number": 22046,
+            "video_time_seconds": 734.87,
+            "video_time": "00:12:14",
+            "detected_at": "2026-12-08T13:03:30.433160+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 61,
+            "machine_id": 40,
+            "frame_number": 22046,
+            "video_time_seconds": 734.87,
+            "video_time": "00:12:14",
+            "detected_at": "2026-12-08T13:03:36.545658+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 62,
+            "machine_id": 40,
+            "frame_number": 22466,
+            "video_time_seconds": 748.87,
+            "video_time": "00:12:28",
+            "detected_at": "2026-12-08T13:04:30.979817+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 62,
+            "machine_id": 40,
+            "frame_number": 22466,
+            "video_time_seconds": 748.87,
+            "video_time": "00:12:28",
+            "detected_at": "2026-12-08T13:04:36.905574+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 63,
+            "machine_id": 40,
+            "frame_number": 22807,
+            "video_time_seconds": 760.23,
+            "video_time": "00:12:40",
+            "detected_at": "2026-12-08T13:05:19.400714+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 63,
+            "machine_id": 40,
+            "frame_number": 22807,
+            "video_time_seconds": 760.23,
+            "video_time": "00:12:40",
+            "detected_at": "2026-12-08T13:05:24.776995+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 64,
+            "machine_id": 41,
+            "frame_number": 23252,
+            "video_time_seconds": 775.07,
+            "video_time": "00:12:55",
+            "detected_at": "2026-12-08T13:06:28.161887+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 64,
+            "machine_id": 41,
+            "frame_number": 23252,
+            "video_time_seconds": 775.07,
+            "video_time": "00:12:55",
+            "detected_at": "2026-12-08T13:06:33.084149+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 65,
+            "machine_id": 41,
+            "frame_number": 23633,
+            "video_time_seconds": 787.77,
+            "video_time": "00:13:07",
+            "detected_at": "2026-12-08T13:07:24.674745+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 65,
+            "machine_id": 41,
+            "frame_number": 23633,
+            "video_time_seconds": 787.77,
+            "video_time": "00:13:07",
+            "detected_at": "2026-12-08T13:07:28.929402+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 66,
+            "machine_id": 41,
+            "frame_number": 23956,
+            "video_time_seconds": 798.53,
+            "video_time": "00:13:18",
+            "detected_at": "2026-12-08T13:08:11.860296+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 66,
+            "machine_id": 41,
+            "frame_number": 23956,
+            "video_time_seconds": 798.53,
+            "video_time": "00:13:18",
+            "detected_at": "2026-12-08T13:08:17.514645+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 67,
+            "machine_id": 44,
+            "frame_number": 24285,
+            "video_time_seconds": 809.5,
+            "video_time": "00:13:29",
+            "detected_at": "2026-12-08T13:09:00.161324+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 67,
+            "machine_id": 44,
+            "frame_number": 24285,
+            "video_time_seconds": 809.5,
+            "video_time": "00:13:29",
+            "detected_at": "2026-12-08T13:09:04.250211+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 68,
+            "machine_id": 45,
+            "frame_number": 24625,
+            "video_time_seconds": 820.83,
+            "video_time": "00:13:40",
+            "detected_at": "2026-12-08T13:09:51.421889+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 68,
+            "machine_id": 45,
+            "frame_number": 24625,
+            "video_time_seconds": 820.83,
+            "video_time": "00:13:40",
+            "detected_at": "2026-12-08T13:09:58.892589+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 69,
+            "machine_id": 45,
+            "frame_number": 24955,
+            "video_time_seconds": 831.83,
+            "video_time": "00:13:51",
+            "detected_at": "2026-12-08T13:10:46.912149+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 69,
+            "machine_id": 45,
+            "frame_number": 24955,
+            "video_time_seconds": 831.83,
+            "video_time": "00:13:51",
+            "detected_at": "2026-12-08T13:10:50.898660+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 70,
+            "machine_id": 45,
+            "frame_number": 25375,
+            "video_time_seconds": 845.83,
+            "video_time": "00:14:05",
+            "detected_at": "2026-12-08T13:11:46.435613+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 70,
+            "machine_id": 45,
+            "frame_number": 25375,
+            "video_time_seconds": 845.83,
+            "video_time": "00:14:05",
+            "detected_at": "2026-12-08T13:11:50.784019+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 71,
+            "machine_id": 45,
+            "frame_number": 25716,
+            "video_time_seconds": 857.2,
+            "video_time": "00:14:17",
+            "detected_at": "2026-12-08T13:12:37.405078+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 71,
+            "machine_id": 45,
+            "frame_number": 25716,
+            "video_time_seconds": 857.2,
+            "video_time": "00:14:17",
+            "detected_at": "2026-12-08T13:12:40.840593+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 72,
+            "machine_id": 46,
+            "frame_number": 26161,
+            "video_time_seconds": 872.03,
+            "video_time": "00:14:32",
+            "detected_at": "2026-12-08T13:13:39.185442+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 72,
+            "machine_id": 46,
+            "frame_number": 26161,
+            "video_time_seconds": 872.03,
+            "video_time": "00:14:32",
+            "detected_at": "2026-12-08T13:13:42.195023+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 73,
+            "machine_id": 46,
+            "frame_number": 26542,
+            "video_time_seconds": 884.73,
+            "video_time": "00:14:44",
+            "detected_at": "2026-12-08T13:14:36.324167+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 73,
+            "machine_id": 46,
+            "frame_number": 26542,
+            "video_time_seconds": 884.73,
+            "video_time": "00:14:44",
+            "detected_at": "2026-12-08T13:14:37.411266+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 74,
+            "machine_id": 46,
+            "frame_number": 26865,
+            "video_time_seconds": 895.5,
+            "video_time": "00:14:55",
+            "detected_at": "2026-12-08T13:15:21.159555+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 74,
+            "machine_id": 46,
+            "frame_number": 26865,
+            "video_time_seconds": 895.5,
+            "video_time": "00:14:55",
+            "detected_at": "2026-12-08T13:15:22.270825+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 75,
+            "machine_id": 49,
+            "frame_number": 27194,
+            "video_time_seconds": 906.47,
+            "video_time": "00:15:06",
+            "detected_at": "2026-12-08T13:16:05.474251+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 75,
+            "machine_id": 49,
+            "frame_number": 27194,
+            "video_time_seconds": 906.47,
+            "video_time": "00:15:06",
+            "detected_at": "2026-12-08T13:16:06.736381+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 76,
+            "machine_id": 50,
+            "frame_number": 27534,
+            "video_time_seconds": 917.8,
+            "video_time": "00:15:17",
+            "detected_at": "2026-12-08T13:16:51.523910+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 76,
+            "machine_id": 50,
+            "frame_number": 27534,
+            "video_time_seconds": 917.8,
+            "video_time": "00:15:17",
+            "detected_at": "2026-12-08T13:16:52.597019+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 77,
+            "machine_id": 50,
+            "frame_number": 27864,
+            "video_time_seconds": 928.8,
+            "video_time": "00:15:28",
+            "detected_at": "2026-12-08T13:17:38.822277+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 77,
+            "machine_id": 50,
+            "frame_number": 27864,
+            "video_time_seconds": 928.8,
+            "video_time": "00:15:28",
+            "detected_at": "2026-12-08T13:17:40.011515+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 78,
+            "machine_id": 50,
+            "frame_number": 28284,
+            "video_time_seconds": 942.8,
+            "video_time": "00:15:42",
+            "detected_at": "2026-12-08T13:18:38.408510+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 78,
+            "machine_id": 50,
+            "frame_number": 28284,
+            "video_time_seconds": 942.8,
+            "video_time": "00:15:42",
+            "detected_at": "2026-12-08T13:18:39.904759+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 79,
+            "machine_id": 50,
+            "frame_number": 28625,
+            "video_time_seconds": 954.17,
+            "video_time": "00:15:54",
+            "detected_at": "2026-12-08T13:19:30.499030+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 79,
+            "machine_id": 50,
+            "frame_number": 28625,
+            "video_time_seconds": 954.17,
+            "video_time": "00:15:54",
+            "detected_at": "2026-12-08T13:19:32.134604+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 80,
+            "machine_id": 51,
+            "frame_number": 29070,
+            "video_time_seconds": 969.0,
+            "video_time": "00:16:09",
+            "detected_at": "2026-12-08T13:20:37.988285+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 80,
+            "machine_id": 51,
+            "frame_number": 29070,
+            "video_time_seconds": 969.0,
+            "video_time": "00:16:09",
+            "detected_at": "2026-12-08T13:20:38.937788+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 81,
+            "machine_id": 51,
+            "frame_number": 29451,
+            "video_time_seconds": 981.7,
+            "video_time": "00:16:21",
+            "detected_at": "2026-12-08T13:21:42.092986+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 81,
+            "machine_id": 51,
+            "frame_number": 29451,
+            "video_time_seconds": 981.7,
+            "video_time": "00:16:21",
+            "detected_at": "2026-12-08T13:21:42.190082+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 82,
+            "machine_id": 51,
+            "frame_number": 29774,
+            "video_time_seconds": 992.47,
+            "video_time": "00:16:32",
+            "detected_at": "2026-12-08T13:22:49.384970+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 82,
+            "machine_id": 51,
+            "frame_number": 29774,
+            "video_time_seconds": 992.47,
+            "video_time": "00:16:32",
+            "detected_at": "2026-12-08T13:22:49.479316+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 83,
+            "machine_id": 54,
+            "frame_number": 30103,
+            "video_time_seconds": 1003.43,
+            "video_time": "00:16:43",
+            "detected_at": "2026-12-08T13:23:39.004174+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 83,
+            "machine_id": 54,
+            "frame_number": 30103,
+            "video_time_seconds": 1003.43,
+            "video_time": "00:16:43",
+            "detected_at": "2026-12-08T13:23:39.094273+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 84,
+            "machine_id": 55,
+            "frame_number": 30443,
+            "video_time_seconds": 1014.77,
+            "video_time": "00:16:54",
+            "detected_at": "2026-12-08T13:24:24.887422+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 84,
+            "machine_id": 55,
+            "frame_number": 30443,
+            "video_time_seconds": 1014.77,
+            "video_time": "00:16:54",
+            "detected_at": "2026-12-08T13:24:25.111488+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 85,
+            "machine_id": 55,
+            "frame_number": 30773,
+            "video_time_seconds": 1025.77,
+            "video_time": "00:17:05",
+            "detected_at": "2026-12-08T13:25:11.055087+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 85,
+            "machine_id": 55,
+            "frame_number": 30773,
+            "video_time_seconds": 1025.77,
+            "video_time": "00:17:05",
+            "detected_at": "2026-12-08T13:25:11.105636+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 86,
+            "machine_id": 55,
+            "frame_number": 31193,
+            "video_time_seconds": 1039.77,
+            "video_time": "00:17:19",
+            "detected_at": "2026-12-08T13:26:24.282491+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 86,
+            "machine_id": 55,
+            "frame_number": 31193,
+            "video_time_seconds": 1039.77,
+            "video_time": "00:17:19",
+            "detected_at": "2026-12-08T13:26:24.432545+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 87,
+            "machine_id": 55,
+            "frame_number": 31534,
+            "video_time_seconds": 1051.13,
+            "video_time": "00:17:31",
+            "detected_at": "2026-12-08T13:27:22.208234+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 87,
+            "machine_id": 55,
+            "frame_number": 31534,
+            "video_time_seconds": 1051.13,
+            "video_time": "00:17:31",
+            "detected_at": "2026-12-08T13:27:22.387459+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 88,
+            "machine_id": 56,
+            "frame_number": 31979,
+            "video_time_seconds": 1065.97,
+            "video_time": "00:17:45",
+            "detected_at": "2026-12-08T13:28:35.178707+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 88,
+            "machine_id": 56,
+            "frame_number": 31979,
+            "video_time_seconds": 1065.97,
+            "video_time": "00:17:45",
+            "detected_at": "2026-12-08T13:28:35.326595+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 89,
+            "machine_id": 56,
+            "frame_number": 32360,
+            "video_time_seconds": 1078.67,
+            "video_time": "00:17:58",
+            "detected_at": "2026-12-08T13:29:44.048119+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 89,
+            "machine_id": 56,
+            "frame_number": 32360,
+            "video_time_seconds": 1078.67,
+            "video_time": "00:17:58",
+            "detected_at": "2026-12-08T13:29:44.621764+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 90,
+            "machine_id": 56,
+            "frame_number": 32683,
+            "video_time_seconds": 1089.43,
+            "video_time": "00:18:09",
+            "detected_at": "2026-12-08T13:30:39.285622+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 90,
+            "machine_id": 56,
+            "frame_number": 32683,
+            "video_time_seconds": 1089.43,
+            "video_time": "00:18:09",
+            "detected_at": "2026-12-08T13:30:40.268301+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 91,
+            "machine_id": 59,
+            "frame_number": 33012,
+            "video_time_seconds": 1100.4,
+            "video_time": "00:18:20",
+            "detected_at": "2026-12-08T13:31:33.752037+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 91,
+            "machine_id": 59,
+            "frame_number": 33012,
+            "video_time_seconds": 1100.4,
+            "video_time": "00:18:20",
+            "detected_at": "2026-12-08T13:31:34.847726+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 92,
+            "machine_id": 60,
+            "frame_number": 33352,
+            "video_time_seconds": 1111.73,
+            "video_time": "00:18:31",
+            "detected_at": "2026-12-08T13:32:30.600110+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 92,
+            "machine_id": 60,
+            "frame_number": 33352,
+            "video_time_seconds": 1111.73,
+            "video_time": "00:18:31",
+            "detected_at": "2026-12-08T13:32:31.068422+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 93,
+            "machine_id": 60,
+            "frame_number": 33682,
+            "video_time_seconds": 1122.73,
+            "video_time": "00:18:42",
+            "detected_at": "2026-12-08T13:33:27.094395+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 93,
+            "machine_id": 60,
+            "frame_number": 33682,
+            "video_time_seconds": 1122.73,
+            "video_time": "00:18:42",
+            "detected_at": "2026-12-08T13:33:27.776715+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 94,
+            "machine_id": 60,
+            "frame_number": 34102,
+            "video_time_seconds": 1136.73,
+            "video_time": "00:18:56",
+            "detected_at": "2026-12-08T13:34:44.970930+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 94,
+            "machine_id": 60,
+            "frame_number": 34102,
+            "video_time_seconds": 1136.73,
+            "video_time": "00:18:56",
+            "detected_at": "2026-12-08T13:34:45.850130+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 95,
+            "machine_id": 60,
+            "frame_number": 34443,
+            "video_time_seconds": 1148.1,
+            "video_time": "00:19:08",
+            "detected_at": "2026-12-08T13:35:51.085393+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 95,
+            "machine_id": 60,
+            "frame_number": 34443,
+            "video_time_seconds": 1148.1,
+            "video_time": "00:19:08",
+            "detected_at": "2026-12-08T13:35:51.453714+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 96,
+            "machine_id": 61,
+            "frame_number": 34888,
+            "video_time_seconds": 1162.93,
+            "video_time": "00:19:22",
+            "detected_at": "2026-12-08T13:36:49.589655+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 96,
+            "machine_id": 61,
+            "frame_number": 34888,
+            "video_time_seconds": 1162.93,
+            "video_time": "00:19:22",
+            "detected_at": "2026-12-08T13:36:49.795814+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 97,
+            "machine_id": 61,
+            "frame_number": 35269,
+            "video_time_seconds": 1175.63,
+            "video_time": "00:19:35",
+            "detected_at": "2026-12-08T13:38:40.553673+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 97,
+            "machine_id": 61,
+            "frame_number": 35269,
+            "video_time_seconds": 1175.63,
+            "video_time": "00:19:35",
+            "detected_at": "2026-12-08T13:38:40.877671+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 98,
+            "machine_id": 61,
+            "frame_number": 35592,
+            "video_time_seconds": 1186.4,
+            "video_time": "00:19:46",
+            "detected_at": "2026-12-08T13:39:27.736785+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 98,
+            "machine_id": 61,
+            "frame_number": 35592,
+            "video_time_seconds": 1186.4,
+            "video_time": "00:19:46",
+            "detected_at": "2026-12-08T13:39:28.120345+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 99,
+            "machine_id": 64,
+            "frame_number": 35921,
+            "video_time_seconds": 1197.37,
+            "video_time": "00:19:57",
+            "detected_at": "2026-12-08T13:40:12.408478+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 99,
+            "machine_id": 64,
+            "frame_number": 35921,
+            "video_time_seconds": 1197.37,
+            "video_time": "00:19:57",
+            "detected_at": "2026-12-08T13:40:12.472631+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 100,
+            "machine_id": 65,
+            "frame_number": 36261,
+            "video_time_seconds": 1208.7,
+            "video_time": "00:20:08",
+            "detected_at": "2026-12-08T13:40:59.128096+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 100,
+            "machine_id": 65,
+            "frame_number": 36261,
+            "video_time_seconds": 1208.7,
+            "video_time": "00:20:08",
+            "detected_at": "2026-12-08T13:40:59.263437+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 101,
+            "machine_id": 65,
+            "frame_number": 36591,
+            "video_time_seconds": 1219.7,
+            "video_time": "00:20:19",
+            "detected_at": "2026-12-08T13:41:45.170882+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 101,
+            "machine_id": 65,
+            "frame_number": 36591,
+            "video_time_seconds": 1219.7,
+            "video_time": "00:20:19",
+            "detected_at": "2026-12-08T13:41:45.401746+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 102,
+            "machine_id": 65,
+            "frame_number": 37011,
+            "video_time_seconds": 1233.7,
+            "video_time": "00:20:33",
+            "detected_at": "2026-12-08T13:42:55.031262+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 102,
+            "machine_id": 65,
+            "frame_number": 37011,
+            "video_time_seconds": 1233.7,
+            "video_time": "00:20:33",
+            "detected_at": "2026-12-08T13:42:56.162683+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 103,
+            "machine_id": 65,
+            "frame_number": 37352,
+            "video_time_seconds": 1245.07,
+            "video_time": "00:20:45",
+            "detected_at": "2026-12-08T13:43:57.318092+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 103,
+            "machine_id": 65,
+            "frame_number": 37352,
+            "video_time_seconds": 1245.07,
+            "video_time": "00:20:45",
+            "detected_at": "2026-12-08T13:43:58.120014+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 104,
+            "machine_id": 66,
+            "frame_number": 37797,
+            "video_time_seconds": 1259.9,
+            "video_time": "00:20:59",
+            "detected_at": "2026-12-08T13:45:05.572071+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 104,
+            "machine_id": 66,
+            "frame_number": 37797,
+            "video_time_seconds": 1259.9,
+            "video_time": "00:20:59",
+            "detected_at": "2026-12-08T13:45:06.333332+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 105,
+            "machine_id": 66,
+            "frame_number": 38178,
+            "video_time_seconds": 1272.6,
+            "video_time": "00:21:12",
+            "detected_at": "2026-12-08T13:46:14.194498+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 105,
+            "machine_id": 66,
+            "frame_number": 38178,
+            "video_time_seconds": 1272.6,
+            "video_time": "00:21:12",
+            "detected_at": "2026-12-08T13:46:14.449840+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 106,
+            "machine_id": 66,
+            "frame_number": 38501,
+            "video_time_seconds": 1283.37,
+            "video_time": "00:21:23",
+            "detected_at": "2026-12-08T13:47:07.318987+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 106,
+            "machine_id": 66,
+            "frame_number": 38501,
+            "video_time_seconds": 1283.37,
+            "video_time": "00:21:23",
+            "detected_at": "2026-12-08T13:47:07.696464+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 107,
+            "machine_id": 69,
+            "frame_number": 38830,
+            "video_time_seconds": 1294.33,
+            "video_time": "00:21:34",
+            "detected_at": "2026-12-08T13:47:56.791987+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 107,
+            "machine_id": 69,
+            "frame_number": 38830,
+            "video_time_seconds": 1294.33,
+            "video_time": "00:21:34",
+            "detected_at": "2026-12-08T13:47:57.178195+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 108,
+            "machine_id": 70,
+            "frame_number": 39170,
+            "video_time_seconds": 1305.67,
+            "video_time": "00:21:45",
+            "detected_at": "2026-12-08T13:48:51.542762+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 108,
+            "machine_id": 70,
+            "frame_number": 39170,
+            "video_time_seconds": 1305.67,
+            "video_time": "00:21:45",
+            "detected_at": "2026-12-08T13:48:52.284112+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 109,
+            "machine_id": 70,
+            "frame_number": 39500,
+            "video_time_seconds": 1316.67,
+            "video_time": "00:21:56",
+            "detected_at": "2026-12-08T13:49:40.930560+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 109,
+            "machine_id": 70,
+            "frame_number": 39500,
+            "video_time_seconds": 1316.67,
+            "video_time": "00:21:56",
+            "detected_at": "2026-12-08T13:49:41.784229+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 110,
+            "machine_id": 70,
+            "frame_number": 39920,
+            "video_time_seconds": 1330.67,
+            "video_time": "00:22:10",
+            "detected_at": "2026-12-08T13:50:43.603733+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 110,
+            "machine_id": 70,
+            "frame_number": 39920,
+            "video_time_seconds": 1330.67,
+            "video_time": "00:22:10",
+            "detected_at": "2026-12-08T13:50:44.721530+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 111,
+            "machine_id": 70,
+            "frame_number": 40261,
+            "video_time_seconds": 1342.03,
+            "video_time": "00:22:22",
+            "detected_at": "2026-12-08T13:51:36.970392+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 111,
+            "machine_id": 70,
+            "frame_number": 40261,
+            "video_time_seconds": 1342.03,
+            "video_time": "00:22:22",
+            "detected_at": "2026-12-08T13:51:37.905386+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 112,
+            "machine_id": 71,
+            "frame_number": 40706,
+            "video_time_seconds": 1356.87,
+            "video_time": "00:22:36",
+            "detected_at": "2026-12-08T13:52:53.271330+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 112,
+            "machine_id": 71,
+            "frame_number": 40706,
+            "video_time_seconds": 1356.87,
+            "video_time": "00:22:36",
+            "detected_at": "2026-12-08T13:52:55.229813+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 113,
+            "machine_id": 71,
+            "frame_number": 41087,
+            "video_time_seconds": 1369.57,
+            "video_time": "00:22:49",
+            "detected_at": "2026-12-08T13:54:11.969022+05:30",
+            "recording_id": "20261208_120403"
+        },
+        {
+            "cutting_number": 113,
+            "machine_id": 71,
+            "frame_number": 41087,
+            "video_time_seconds": 1369.57,
+            "video_time": "00:22:49",
+            "detected_at": "2026-12-08T13:54:12.722027+05:30",
+            "recording_id": "20261208_120537"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 1837,
+            "video_time_seconds": 73.48,
+            "video_time": "00:01:13",
+            "detected_at": "2026-12-08T17:22:56.488656+05:30",
+            "recording_id": "20261208_171808"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 1,
+            "frame_number": 16587,
+            "video_time_seconds": 663.48,
+            "video_time": "00:11:03",
+            "detected_at": "2026-12-08T17:53:38.568206+05:30",
+            "recording_id": "20261208_172243"
+        },
+        {
+            "cutting_number": 2,
+            "machine_id": 1,
+            "frame_number": 31158,
+            "video_time_seconds": 1246.32,
+            "video_time": "00:20:46",
+            "detected_at": "2026-12-08T18:20:07.352607+05:30",
+            "recording_id": "20261208_172243"
+        },
+        {
+            "cutting_number": 1,
+            "machine_id": 2,
+            "frame_number": 2842,
+            "video_time_seconds": 113.68,
+            "video_time": "00:01:53",
+            "detected_at": "2026-12-10T12:32:34.501087+05:30",
+            "recording_id": "20261210_121335"
+        }
+    ]
+}
