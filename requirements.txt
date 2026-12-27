@@ -1,0 +1,7 @@
+Flask
+numpy
+opencv-python
+python-dotenv
+requests
+supervision>=0.25,<1
+ultralytics
